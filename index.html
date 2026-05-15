@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0">
+<meta name="description" content="Free Nigeria Salary & NYSC Allowance Calculator 2025 — Calculate take-home pay, NYSC monthly allowance by state, and compare professional salaries in Nigeria.">
+<meta name="keywords" content="NYSC allowance 2025, Nigeria salary calculator, civil service grade level salary, take home pay Nigeria">
+<meta name="theme-color" content="#052e16">
+<title>Nigeria Salary Calculator — NYSC Allowance & Take-Home Pay 2025</title>
+
+<!-- ════════════════════════════════════════════════════════════════
+     AD LAYER 1 — ADSTERRA POPUNDER
+     How to get this code:
+       1. Login to adsterra.com
+       2. Go to: Sites → click your site → Add Format
+       3. Select: Popunder
+       4. Set frequency cap: 1 per user per 24 hours
+       5. Copy the JS snippet and paste it below
+     This fires ONE background tab per visitor — your highest CPM format
+     ════════════════════════════════════════════════════════════════ -->
+<!-- ADSTERRA POPUNDER START — paste your code here -->
+
+<!-- ADSTERRA POPUNDER END -->
+
+<!-- ════════════════════════════════════════════════════════════════
+     AD LAYER 2 — MONETAG PUSH SUBSCRIPTION
+     How to get this code:
+       1. Login to monetag.com
+       2. Go to: Create Zone → Push Notifications
+       3. Zone name: NaijaCalc Push
+       4. Copy the script tag and paste it below
+     Builds your free retargeting subscriber list
+     ════════════════════════════════════════════════════════════════ -->
+<!-- MONETAG PUSH START — paste your code here -->
+
+<!-- MONETAG PUSH END -->
+
+<!-- ════════════════════════════════════════════════════════════════
+     GOOGLE ANALYTICS 4
+     How to set up:
+       1. Go to analytics.google.com → create property
+       2. Property name: NaijaCalc Nigeria
+       3. Timezone: Nigeria (WAT), Currency: NGN
+       4. Copy your Measurement ID (looks like G-XXXXXXXXXX)
+       5. Replace BOTH instances of G-XXXXXXXXXX below with your ID
+     ════════════════════════════════════════════════════════════════ -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<!-- END GOOGLE ANALYTICS -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ─────────────────────────────────────────────────
+   RESET & BASE
+───────────────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --bg:       #f0fdf4;
+  --sf:       #ffffff;
+  --sf2:      #dcfce7;
+  --bdr:      #bbf7d0;
+  --grn:      #16a34a;
+  --grn2:     #22c55e;
+  --grn3:     #15803d;
+  --dk:       #052e16;
+  --tx:       #14532d;
+  --mt:       #166534;
+  --lite:     #4ade80;
+  --gold:     #ca8a04;
+  --red:      #dc2626;
+  --orange:   #ea580c;
+  --sh:       0 4px 24px rgba(22,163,74,.12);
+  --sh2:      0 2px 8px rgba(22,163,74,.08);
+  --r:        14px;
+  --r-sm:     10px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--tx);
+  min-height: 100vh;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(22,163,74,.10), transparent 60%),
+    radial-gradient(ellipse 40% 30% at 90% 85%, rgba(21,128,61,.07), transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.wrap {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 0 16px 64px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ─────────────────────────────────────────────────
+   HEADER
+───────────────────────────────────────────────── */
+.hdr {
+  padding: 18px 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid var(--bdr);
+  margin-bottom: 20px;
+}
+.logo {
+  width: 38px; height: 38px;
+  background: linear-gradient(135deg, var(--grn3), var(--grn2));
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; flex-shrink: 0;
+  box-shadow: 0 2px 10px rgba(22,163,74,.3);
+}
+.brand {
+  font-weight: 800; font-size: 16px;
+  color: var(--dk); letter-spacing: -.3px;
+}
+.brand-sub {
+  font-size: 10px; font-weight: 500;
+  color: var(--mt); letter-spacing: .5px;
+  display: block; margin-top: 1px;
+}
+.hdr-badge {
+  margin-left: auto;
+  font-size: 10px; font-weight: 700;
+  color: var(--grn);
+  background: rgba(22,163,74,.1);
+  border: 1px solid rgba(22,163,74,.25);
+  padding: 3px 10px; border-radius: 20px;
+  letter-spacing: .3px;
+}
+
+/* ─────────────────────────────────────────────────
+   HERO
+───────────────────────────────────────────────── */
+.hero {
+  padding: 6px 0 22px;
+  text-align: center;
+}
+.hero h1 {
+  font-weight: 800;
+  font-size: clamp(22px, 6.5vw, 28px);
+  line-height: 1.2;
+  color: var(--dk);
+  margin-bottom: 8px;
+  letter-spacing: -.5px;
+}
+.hero h1 .acc { color: var(--grn); }
+.hero p { font-size: 13px; color: var(--mt); font-weight: 400; }
+
+/* ─────────────────────────────────────────────────
+   AD SLOTS
+───────────────────────────────────────────────── */
+.ad-slot {
+  width: 100%; margin-bottom: 18px;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 60px; border-radius: var(--r-sm);
+  overflow: hidden; position: relative;
+  border: 1.5px dashed var(--bdr);
+}
+.ad-note {
+  font-size: 9px; color: var(--lite);
+  position: absolute; top: 4px; left: 8px;
+  text-transform: uppercase; letter-spacing: .5px;
+  opacity: .6;
+}
+.ad-ph {
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 5px; padding: 16px;
+  width: 300px;
+}
+.ad-ph .ph-title { font-size: 11px; color: var(--lite); opacity: .6; font-weight: 600; }
+.ad-ph .ph-note  { font-size: 10px; color: var(--gold); opacity: .8; }
+
+.ad-strip {
+  min-height: 54px;
+  background: rgba(220,252,231,.5);
+  border: 1.5px dashed var(--bdr);
+  border-radius: var(--r-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 10px; color: var(--lite);
+  opacity: .6; margin: 12px 0;
+}
+
+/* ─────────────────────────────────────────────────
+   TABS
+───────────────────────────────────────────────── */
+.tabs {
+  display: flex;
+  border: 1.5px solid var(--bdr);
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  margin-bottom: 16px;
+  background: var(--sf2);
+}
+.tab {
+  flex: 1; padding: 11px 4px;
+  border: none; background: transparent;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px; font-weight: 600;
+  color: var(--mt); cursor: pointer;
+  transition: all .15s;
+  -webkit-tap-highlight-color: transparent;
+  text-align: center; line-height: 1.3;
+}
+.tab.on { background: var(--grn); color: white; }
+
+/* ─────────────────────────────────────────────────
+   CARD
+───────────────────────────────────────────────── */
+.card {
+  background: var(--sf);
+  border: 1.5px solid var(--bdr);
+  border-radius: var(--r);
+  padding: 20px;
+  margin-bottom: 14px;
+  box-shadow: var(--sh);
+}
+.card-title {
+  font-weight: 700; font-size: 11px;
+  color: var(--mt); text-transform: uppercase;
+  letter-spacing: .8px; margin-bottom: 16px;
+  display: flex; align-items: center; gap: 8px;
+}
+.card-title::before {
+  content: '';
+  width: 3px; height: 14px;
+  background: linear-gradient(180deg, var(--grn), var(--grn2));
+  border-radius: 2px;
+}
+
+/* ─────────────────────────────────────────────────
+   FORM ELEMENTS
+───────────────────────────────────────────────── */
+.field { margin-bottom: 14px; }
+
+label {
+  display: block;
+  font-size: 11px; font-weight: 600;
+  color: var(--mt); margin-bottom: 5px;
+  letter-spacing: .3px; text-transform: uppercase;
+}
+
+.iw {
+  display: flex; align-items: center;
+  background: var(--bg);
+  border: 1.5px solid var(--bdr);
+  border-radius: var(--r-sm); overflow: hidden;
+  transition: border-color .2s, box-shadow .2s;
+}
+.iw:focus-within {
+  border-color: var(--grn);
+  box-shadow: 0 0 0 3px rgba(22,163,74,.12);
+}
+.pfx {
+  padding: 0 11px;
+  font-size: 13px; font-weight: 700;
+  color: var(--grn);
+  background: rgba(22,163,74,.08);
+  border-right: 1.5px solid var(--bdr);
+  height: 44px; display: flex;
+  align-items: center; min-width: 46px;
+  justify-content: center; flex-shrink: 0;
+}
+
+input[type=number],
+select {
+  -webkit-appearance: none; appearance: none;
+  background: transparent; border: none; outline: none;
+  color: var(--dk);
+  font-family: 'Inter', sans-serif;
+  font-size: 15px; font-weight: 500;
+  padding: 0 12px; height: 44px; width: 100%;
+}
+input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; }
+select { cursor: pointer; }
+
+/* ─────────────────────────────────────────────────
+   GRADE LEVEL PILLS
+───────────────────────────────────────────────── */
+.pills {
+  display: flex; flex-wrap: wrap;
+  gap: 7px; margin-bottom: 14px;
+}
+.pill {
+  padding: 7px 12px; border-radius: 20px;
+  border: 1.5px solid var(--bdr);
+  background: var(--sf2); color: var(--mt);
+  font-size: 11px; font-weight: 700;
+  cursor: pointer; transition: all .15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.pill.on {
+  background: var(--grn);
+  border-color: var(--grn); color: white;
+}
+
+/* ─────────────────────────────────────────────────
+   BUTTON
+───────────────────────────────────────────────── */
+.btn {
+  width: 100%; padding: 15px;
+  background: linear-gradient(135deg, var(--grn3), var(--grn2));
+  border: none; border-radius: var(--r-sm);
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px; font-weight: 700;
+  cursor: pointer; letter-spacing: .2px;
+  transition: opacity .15s, transform .1s;
+  -webkit-tap-highlight-color: transparent;
+  margin-top: 4px;
+}
+.btn:active { transform: scale(.98); opacity: .9; }
+
+/* ─────────────────────────────────────────────────
+   RESULT BLOCK
+───────────────────────────────────────────────── */
+.res { display: none; animation: fadeUp .35s ease both; }
+.res.show { display: block; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.result-hero {
+  background: linear-gradient(135deg, #14532d, #166534);
+  border-radius: var(--r);
+  padding: 22px; text-align: center;
+  margin-bottom: 14px; position: relative; overflow: hidden;
+}
+.result-hero::before {
+  content: '₦'; position: absolute;
+  right: -10px; top: -10px;
+  font-size: 100px; font-weight: 800;
+  color: rgba(255,255,255,.05); line-height: 1;
+}
+.rh-label {
+  font-size: 11px; color: rgba(255,255,255,.7);
+  text-transform: uppercase; letter-spacing: .8px;
+  font-weight: 600; margin-bottom: 6px;
+}
+.rh-value {
+  font-size: clamp(32px, 10vw, 44px);
+  font-weight: 800; color: #4ade80;
+  line-height: 1; letter-spacing: -1.5px;
+  margin-bottom: 4px;
+}
+.rh-sub { font-size: 12px; color: rgba(255,255,255,.6); }
+
+/* STAT GRID */
+.stat-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 10px; margin-bottom: 14px;
+}
+.stat-box {
+  background: var(--sf2);
+  border: 1.5px solid var(--bdr);
+  border-radius: var(--r-sm);
+  padding: 13px; text-align: center;
+}
+.stat-val {
+  font-size: 17px; font-weight: 800;
+  color: var(--grn); margin-bottom: 3px;
+  letter-spacing: -.5px;
+}
+.stat-val.red    { color: var(--red); }
+.stat-val.gold   { color: var(--gold); }
+.stat-val.orange { color: var(--orange); }
+.stat-lbl {
+  font-size: 10px; color: var(--mt);
+  font-weight: 600; text-transform: uppercase;
+  letter-spacing: .3px;
+}
+
+/* INFO ROWS */
+.info-row {
+  display: flex; align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(187,247,208,.5);
+}
+.info-row:last-child { border: none; }
+.ir-label { font-size: 13px; color: var(--mt); font-weight: 500; }
+.ir-val   { font-size: 13px; color: var(--dk); font-weight: 700; }
+
+/* PANEL */
+.panel     { display: none; }
+.panel.on  { display: block; }
+
+/* ─────────────────────────────────────────────────
+   RELATED TOOLS GRID
+───────────────────────────────────────────────── */
+.tools-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+.tool-link {
+  display: flex; align-items: center; gap: 9px;
+  background: var(--sf);
+  border: 1.5px solid var(--bdr);
+  border-radius: var(--r-sm); padding: 12px;
+  text-decoration: none; color: var(--dk);
+  transition: border-color .15s, background .15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.tool-link:hover { border-color: var(--grn); background: var(--sf2); }
+.tool-icon {
+  font-size: 18px; width: 32px; height: 32px;
+  background: var(--sf2); border-radius: 7px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.tool-name { font-weight: 700; font-size: 11px; margin-bottom: 1px; }
+.tool-desc { font-size: 10px; color: var(--mt); }
+
+/* ─────────────────────────────────────────────────
+   FOOTER
+───────────────────────────────────────────────── */
+footer {
+  text-align: center; padding: 20px 0;
+  font-size: 11px; color: var(--mt);
+  border-top: 1.5px solid var(--bdr);
+  margin-top: 24px; line-height: 1.9;
+}
+footer a { color: var(--mt); text-decoration: none; }
+footer a:hover { color: var(--grn); }
+
+/* ─────────────────────────────────────────────────
+   PRIVACY POLICY SECTION (hidden by default)
+───────────────────────────────────────────────── */
+#privacy-section {
+  display: none;
+  background: var(--sf);
+  border: 1.5px solid var(--bdr);
+  border-radius: var(--r);
+  padding: 20px; margin-top: 16px;
+  font-size: 12px; color: var(--mt); line-height: 1.7;
+}
+#privacy-section h3 {
+  font-size: 13px; font-weight: 700;
+  color: var(--dk); margin-bottom: 10px;
+}
+
+/* ─────────────────────────────────────────────────
+   COOKIE CONSENT BANNER
+───────────────────────────────────────────────── */
+.cookie-bar {
+  position: fixed; bottom: 0; left: 0; right: 0;
+  background: rgba(5,46,22,.97);
+  border-top: 1.5px solid var(--bdr);
+  padding: 12px 16px;
+  display: flex; align-items: center; gap: 12px;
+  z-index: 1000; backdrop-filter: blur(8px);
+  font-size: 12px; color: rgba(187,247,208,.8);
+}
+.cookie-bar.hidden { display: none; }
+.cookie-bar p { flex: 1; line-height: 1.4; }
+.cookie-bar a { color: #4ade80; }
+.cookie-accept {
+  background: var(--grn); color: white; border: none;
+  padding: 8px 14px; border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px; font-weight: 700;
+  cursor: pointer; flex-shrink: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ════════════════════════════════════════════════════════════════
+     AD LAYER 3 — ADSTERRA DIRECT LINK (Hidden iframe)
+     How to get this URL:
+       1. Login to adsterra.com
+       2. Go to: Sites → your site → Add Format → Direct Link
+       3. Copy the URL (not a script — just a plain URL)
+       4. Replace PASTE_YOUR_ADSTERRA_DIRECT_LINK_URL_HERE below
+     This fires on every page load — earns $0.10–$0.40 RPM extra
+     Completely invisible to users
+     ════════════════════════════════════════════════════════════════ -->
+<iframe
+  src="PASTE_YOUR_ADSTERRA_DIRECT_LINK_URL_HERE"
+  width="1" height="1"
+  style="position:fixed;left:-9999px;top:-9999px;border:none;overflow:hidden"
+  scrolling="no" frameborder="0"
+  aria-hidden="true" tabindex="-1">
+</iframe>
+<!-- DIRECT LINK END -->
+
+<div class="wrap">
+
+  <!-- HEADER -->
+  <header class="hdr">
+    <div class="logo">🇳🇬</div>
+    <div>
+      <span class="brand">NaijaCalc</span>
+      <span class="brand-sub">Free Nigerian Tools</span>
+    </div>
+    <span class="hdr-badge">100% FREE</span>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Nigeria <span class="acc">Salary</span> &amp;<br>NYSC Calculator 2025</h1>
+    <p>Take-home pay · NYSC allowance by state · Civil service grade levels</p>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════
+       AD POSITION 1 — ADSTERRA NATIVE BANNER 300×250
+       Placement: Above the tool — highest viewability position
+       How to get:
+         adsterra.com → Sites → Add Format → Native Banners → 300×250
+       REPLACE the placeholder below with your Adsterra code
+       ════════════════════════════════════════════════════════════ -->
+  <div class="ad-slot">
+    <span class="ad-note">Advertisement</span>
+    <!-- REPLACE THIS BLOCK with Adsterra Native Banner 300×250 code -->
+    <div class="ad-ph">
+      <div class="ph-title">📢 Adsterra Native Banner 300×250</div>
+      <div class="ph-note">Position 1 · Paste your ad code here after approval</div>
+    </div>
+    <!-- END ADSTERRA POSITION 1 -->
+  </div>
+
+  <!-- TOOL TABS -->
+  <div class="tabs">
+    <button class="tab on" onclick="switchTab('nysc')">NYSC<br>ALLOWANCE</button>
+    <button class="tab"    onclick="switchTab('salary')">SALARY<br>CALCULATOR</button>
+    <button class="tab"    onclick="switchTab('civil')">CIVIL<br>SERVICE</button>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       PANEL 1 — NYSC ALLOWANCE CALCULATOR
+       ═══════════════════════════════════════ -->
+  <div class="panel on" id="panel-nysc">
+    <div class="card">
+      <div class="card-title">NYSC Monthly Allowance Calculator</div>
+
+      <div class="field">
+        <label>Deployment State</label>
+        <div class="iw">
+          <span class="pfx">📍</span>
+          <select id="nysc-state" onchange="calcNYSC()">
+            <option value="33000">Lagos State — Higher allowance</option>
+            <option value="33000">Abuja (FCT) — Higher allowance</option>
+            <option value="33000">Rivers State — Higher allowance</option>
+            <option value="30000" selected>Delta State</option>
+            <option value="30000">Ogun State</option>
+            <option value="30000">Anambra State</option>
+            <option value="30000">Edo State</option>
+            <option value="30000">Imo State</option>
+            <option value="30000">Oyo State</option>
+            <option value="30000">Kano State</option>
+            <option value="30000">Kaduna State</option>
+            <option value="30000">Enugu State</option>
+            <option value="30000">Cross River State</option>
+            <option value="30000">Akwa Ibom State</option>
+            <option value="30000">Borno State</option>
+            <option value="30000">Other States</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>State Government Top-Up Allowance (₦)</label>
+        <div class="iw">
+          <span class="pfx">₦</span>
+          <input type="number" id="state-topup" value="5000"
+                 placeholder="e.g. 5000" oninput="calcNYSC()">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>PPA Monthly Allowance — Meal / Transport (₦)</label>
+        <div class="iw">
+          <span class="pfx">₦</span>
+          <input type="number" id="ppa-allow" value="10000"
+                 placeholder="e.g. 10000" oninput="calcNYSC()">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Other Monthly Income (₦) — Optional</label>
+        <div class="iw">
+          <span class="pfx">₦</span>
+          <input type="number" id="other-income" value="0"
+                 placeholder="e.g. 0" oninput="calcNYSC()">
+        </div>
+      </div>
+
+      <button class="btn" onclick="calcNYSC()">Calculate NYSC Total Income →</button>
+    </div>
+
+    <!-- NYSC RESULT -->
+    <div class="res" id="res-nysc">
+      <div class="result-hero">
+        <div class="rh-label">Monthly NYSC Income</div>
+        <div class="rh-value" id="nysc-total">₦0</div>
+        <div class="rh-sub"   id="nysc-sub">Federal stipend + State allowance + PPA</div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-val">₦33,000</div>
+          <div class="stat-lbl">Federal Stipend</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val gold" id="nysc-state-out">₦5,000</div>
+          <div class="stat-lbl">State Top-Up</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="nysc-ppa-out">₦10,000</div>
+          <div class="stat-lbl">PPA Allowance</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val gold" id="nysc-annual">₦576,000</div>
+          <div class="stat-lbl">Annual Total</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Monthly Breakdown</div>
+        <div class="info-row">
+          <span class="ir-label">Federal Government Stipend</span>
+          <span class="ir-val">₦33,000</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">State Government Allowance</span>
+          <span class="ir-val" id="nysc-state-row">₦5,000</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">PPA Allowance</span>
+          <span class="ir-val" id="nysc-ppa-row">₦10,000</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Other Income</span>
+          <span class="ir-val" id="nysc-other-row">₦0</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label" style="font-weight:700;color:var(--dk)">Total Monthly Income</span>
+          <span class="ir-val" style="color:var(--grn)" id="nysc-total-row">₦48,000</span>
+        </div>
+      </div>
+
+      <!-- AD POSITION 2 — MONETAG IN-PAGE PUSH 320×50
+           How to get: monetag.com → Create Zone → In-Page Push → 320×50
+           REPLACE the div below with your Monetag code -->
+      <div class="ad-strip" id="ad-pos2-nysc">
+        <!-- REPLACE: Monetag In-Page Push 320×50 code — Position 2 -->
+        Monetag In-Page Push 320×50 · Position 2 · Replace with your ad code
+        <!-- END MONETAG POSITION 2 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       PANEL 2 — SALARY CALCULATOR
+       ═══════════════════════════════════════ -->
+  <div class="panel" id="panel-salary">
+    <div class="card">
+      <div class="card-title">Take-Home Salary Calculator</div>
+
+      <div class="field">
+        <label>Select Profession (sets typical salary)</label>
+        <div class="iw">
+          <span class="pfx">👔</span>
+          <select id="profession" onchange="profChange()">
+            <option value="150000">Software Engineer — ₦150,000–₦500,000</option>
+            <option value="80000">Nurse / Midwife — ₦60,000–₦120,000</option>
+            <option value="70000">Secondary School Teacher (Private)</option>
+            <option value="120000">Accountant / Auditor</option>
+            <option value="200000">Medical Doctor (Government Hospital)</option>
+            <option value="100000">Civil / Structural Engineer</option>
+            <option value="60000">Security Officer / Guard</option>
+            <option value="180000">Petroleum / Oil &amp; Gas Engineer</option>
+            <option value="90000">Bank Teller / Customer Service</option>
+            <option value="250000">Senior Bank Officer (Grade 1)</option>
+            <option value="40000">NYSC Corps Member (after service)</option>
+            <option value="0">Enter Custom Salary Below ↓</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Monthly Gross Salary (₦) — Override or Custom</label>
+        <div class="iw">
+          <span class="pfx">₦</span>
+          <input type="number" id="gross-salary" value="150000"
+                 placeholder="e.g. 150000" oninput="calcSalary()">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Pension Scheme</label>
+        <div class="iw">
+          <span class="pfx">🏦</span>
+          <select id="pension-type" onchange="calcSalary()">
+            <option value="0.08">Employee 8% (Standard CPS)</option>
+            <option value="0">No Pension (Self-Employed / Informal)</option>
+            <option value="0.05">NHIS Only (5%)</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn" onclick="calcSalary()">Calculate Take-Home Pay →</button>
+    </div>
+
+    <!-- SALARY RESULT -->
+    <div class="res" id="res-salary">
+      <div class="result-hero">
+        <div class="rh-label">Monthly Take-Home Pay</div>
+        <div class="rh-value" id="net-salary">₦0</div>
+        <div class="rh-sub"   id="sal-sub">After PAYE tax &amp; pension deductions</div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-val" id="gross-out">₦0</div>
+          <div class="stat-lbl">Gross Salary</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val red" id="tax-out">₦0</div>
+          <div class="stat-lbl">PAYE Tax</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val red" id="pension-out">₦0</div>
+          <div class="stat-lbl">Pension Deduction</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="net-out">₦0</div>
+          <div class="stat-lbl">Net Take-Home</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Detailed Breakdown</div>
+        <div class="info-row">
+          <span class="ir-label">Gross Monthly Salary</span>
+          <span class="ir-val" id="sal-gross-row">₦0</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Consolidated Relief Allowance (CRA)</span>
+          <span class="ir-val" id="sal-cra-row">₦0</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Taxable Income (Annual)</span>
+          <span class="ir-val" id="sal-taxable-row">₦0</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Monthly PAYE Tax</span>
+          <span class="ir-val red" id="sal-tax-row">₦0</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Monthly Pension (Employee)</span>
+          <span class="ir-val red" id="sal-pension-row">₦0</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label" style="font-weight:700;color:var(--dk)">Monthly Take-Home</span>
+          <span class="ir-val"   style="color:var(--grn)" id="sal-net-row">₦0</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Effective Tax Rate</span>
+          <span class="ir-val gold" id="sal-tax-rate">0%</span>
+        </div>
+      </div>
+
+      <div class="ad-strip" id="ad-pos2-salary">
+        <!-- REPLACE: Monetag In-Page Push 320×50 code -->
+        Monetag In-Page Push 320×50 · Position 2 · Replace with your ad code
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       PANEL 3 — CIVIL SERVICE GRADE LEVELS
+       ═══════════════════════════════════════ -->
+  <div class="panel" id="panel-civil">
+    <div class="card">
+      <div class="card-title">Federal Civil Service Grade Level Salary 2025</div>
+
+      <label style="margin-bottom:10px">Select Grade Level</label>
+      <div class="pills" id="gl-pills">
+        <button class="pill" data-gl="3"  data-base="42000"  onclick="setGL(this)">GL 03</button>
+        <button class="pill" data-gl="4"  data-base="52000"  onclick="setGL(this)">GL 04</button>
+        <button class="pill" data-gl="5"  data-base="62000"  onclick="setGL(this)">GL 05</button>
+        <button class="pill" data-gl="6"  data-base="74000"  onclick="setGL(this)">GL 06</button>
+        <button class="pill on" data-gl="7" data-base="90000" onclick="setGL(this)">GL 07</button>
+        <button class="pill" data-gl="8"  data-base="115000" onclick="setGL(this)">GL 08</button>
+        <button class="pill" data-gl="9"  data-base="145000" onclick="setGL(this)">GL 09</button>
+        <button class="pill" data-gl="10" data-base="175000" onclick="setGL(this)">GL 10</button>
+        <button class="pill" data-gl="12" data-base="220000" onclick="setGL(this)">GL 12</button>
+        <button class="pill" data-gl="13" data-base="280000" onclick="setGL(this)">GL 13</button>
+        <button class="pill" data-gl="14" data-base="350000" onclick="setGL(this)">GL 14</button>
+        <button class="pill" data-gl="15" data-base="430000" onclick="setGL(this)">GL 15</button>
+        <button class="pill" data-gl="16" data-base="520000" onclick="setGL(this)">GL 16</button>
+        <button class="pill" data-gl="17" data-base="650000" onclick="setGL(this)">GL 17</button>
+      </div>
+
+      <div class="field">
+        <label>Increment Step (1 to 15)</label>
+        <div class="iw">
+          <span class="pfx">Step</span>
+          <input type="number" id="gl-step" value="1" min="1" max="15"
+                 oninput="calcGL()">
+        </div>
+      </div>
+
+      <button class="btn" onclick="calcGL()">Show Full Salary Package →</button>
+    </div>
+
+    <!-- CIVIL SERVICE RESULT -->
+    <div class="res" id="res-civil">
+      <div class="result-hero">
+        <div class="rh-label">Monthly Basic Salary</div>
+        <div class="rh-value" id="gl-basic">₦90,000</div>
+        <div class="rh-sub"   id="gl-sub">GL 07 Step 1 — Federal Civil Service</div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-val gold" id="gl-housing">₦13,500</div>
+          <div class="stat-lbl">Housing Allow.</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val gold" id="gl-transport">₦9,000</div>
+          <div class="stat-lbl">Transport Allow.</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="gl-total">₦112,500</div>
+          <div class="stat-lbl">Total Package</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="gl-net">₦92,250</div>
+          <div class="stat-lbl">Est. Take-Home</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Package Breakdown</div>
+        <div class="info-row">
+          <span class="ir-label">Basic Salary</span>
+          <span class="ir-val" id="gl-basic-row">₦90,000</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Housing Allowance (15%)</span>
+          <span class="ir-val" id="gl-housing-row">₦13,500</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Transport Allowance (10%)</span>
+          <span class="ir-val" id="gl-transport-row">₦9,000</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Leave Allowance (10% annual/12)</span>
+          <span class="ir-val" id="gl-leave-row">₦750</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Gross Total Package</span>
+          <span class="ir-val" id="gl-total-row">₦113,250</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label red" style="color:var(--red)">PAYE Tax (est.)</span>
+          <span class="ir-val red"   id="gl-tax-row">₦8,750</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label red" style="color:var(--red)">Pension (Employee 8%)</span>
+          <span class="ir-val red"   id="gl-pension-row">₦7,200</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label" style="font-weight:700;color:var(--dk)">Estimated Take-Home</span>
+          <span class="ir-val"   style="color:var(--grn)" id="gl-net-row">₦97,300</span>
+        </div>
+      </div>
+
+      <div class="ad-strip" id="ad-pos2-civil">
+        <!-- REPLACE: Monetag In-Page Push 320×50 code -->
+        Monetag In-Page Push 320×50 · Position 2 · Replace with your ad code
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════
+       AD POSITION 3 — ADSTERRA NATIVE BANNER 300×250
+       Placement: Before related tools — catches high-intent readers
+       REPLACE the placeholder below with your second Adsterra code
+       ════════════════════════════════════════════════════════════ -->
+  <div class="ad-slot" style="min-height:260px;margin-bottom:14px">
+    <span class="ad-note">Advertisement</span>
+    <!-- REPLACE THIS BLOCK with second Adsterra Native Banner 300×250 code -->
+    <div class="ad-ph" style="height:250px">
+      <div class="ph-title">📣 Adsterra Native Banner 300×250</div>
+      <div class="ph-note">Position 3 · Paste your second ad code here after approval</div>
+    </div>
+    <!-- END ADSTERRA POSITION 3 -->
+  </div>
+
+  <!-- RELATED TOOLS -->
+  <div class="card">
+    <div class="card-title">More Free Nigerian Tools</div>
+    <div class="tools-grid">
+      <a href="/naira-dollar-rate" class="tool-link">
+        <div class="tool-icon">💱</div>
+        <div>
+          <div class="tool-name">₦ Dollar Rate</div>
+          <div class="tool-desc">USD/NGN today</div>
+        </div>
+      </a>
+      <a href="/jamb-score-calculator" class="tool-link">
+        <div class="tool-icon">📚</div>
+        <div>
+          <div class="tool-name">JAMB Score</div>
+          <div class="tool-desc">University cut-off</div>
+        </div>
+      </a>
+      <a href="/data-bundle-calculator" class="tool-link">
+        <div class="tool-icon">📱</div>
+        <div>
+          <div class="tool-name">Data Bundle</div>
+          <div class="tool-desc">MTN/Airtel/Glo/9mobile</div>
+        </div>
+      </a>
+      <a href="/fuel-cost-calculator" class="tool-link">
+        <div class="tool-icon">⛽</div>
+        <div>
+          <div class="tool-name">Fuel Cost</div>
+          <div class="tool-desc">Trip cost calculator</div>
+        </div>
+      </a>
+      <a href="/bank-transfer-charges" class="tool-link">
+        <div class="tool-icon">🏦</div>
+        <div>
+          <div class="tool-name">Bank Charges</div>
+          <div class="tool-desc">GTB / Access / UBA</div>
+        </div>
+      </a>
+      <a href="/waec-grade-calculator" class="tool-link">
+        <div class="tool-icon">🎓</div>
+        <div>
+          <div class="tool-name">WAEC Grades</div>
+          <div class="tool-desc">Score to grade</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- SEO CONTENT -->
+  <div class="card" style="font-size:13px;color:var(--mt);line-height:1.7">
+    <div class="card-title">About This Calculator</div>
+    <p>This free NaijaCalc salary calculator helps Nigerians calculate their exact take-home pay after PAYE tax and pension deductions. Use the NYSC tab to find your total monthly allowance by state, including federal stipend, state top-up, and PPA allowance. The Civil Service tab shows grade level salaries from GL 03 to GL 17.</p>
+  </div>
+
+  <!-- PRIVACY POLICY (required for Adsterra & Monetag TOS) -->
+  <div id="privacy-section">
+    <h3>Privacy Policy — NaijaCalc</h3>
+    <p>NaijaCalc uses cookies and displays third-party advertisements (Adsterra, Monetag) to keep all tools free. These ad networks may collect anonymous usage data to serve relevant advertising. We do not collect personally identifiable information such as names, emails, or financial details. By continuing to use this site you agree to the use of cookies and advertising. Our tools provide indicative calculations only — verify results with official sources. Contact: [your-email@gmail.com]</p>
+  </div>
+
+  <footer>
+    © 2025 NaijaCalc — Free Nigerian Finance &amp; Career Tools<br>
+    <a href="#" onclick="togglePrivacy();return false">Privacy Policy</a> ·
+    <a href="#" onclick="return false">Disclaimer</a> ·
+    <a href="#" onclick="return false">Contact</a><br>
+    <span style="font-size:10px;opacity:.55">Calculations are indicative only. Verify with IPPIS, FIRS &amp; your HR department.</span>
+  </footer>
+
+</div><!-- /wrap -->
+
+<!-- COOKIE CONSENT BANNER -->
+<div class="cookie-bar" id="cookie-bar">
+  <p>We use cookies &amp; display ads to keep NaijaCalc free for all Nigerians.
+     <a href="#" onclick="togglePrivacy();return false">Privacy Policy</a></p>
+  <button class="cookie-accept" onclick="acceptCookie()">Accept &amp; Continue</button>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════════
+     JAVASCRIPT — All Calculator Logic
+     ════════════════════════════════════════════════════════════════ -->
+<script>
+'use strict';
+
+// ── FORMAT HELPERS ────────────────────────────────────────────────
+const fmt  = n => '₦' + Math.round(n).toLocaleString('en-NG');
+const fmtP = n => n.toFixed(1) + '%';
+
+// ── TAB SWITCHING ─────────────────────────────────────────────────
+function switchTab(id) {
+  const tabs = ['nysc','salary','civil'];
+  document.querySelectorAll('.tab').forEach((t, i) =>
+    t.classList.toggle('on', tabs[i] === id)
+  );
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('on'));
+  document.getElementById('panel-' + id).classList.add('on');
+  // GA4 event
+  if (typeof gtag !== 'undefined') {
+    gtag('event', 'tab_switched', { 'tab_name': id });
+  }
+}
+
+// ── NYSC CALCULATOR ───────────────────────────────────────────────
+function calcNYSC() {
+  const FED_STIPEND = 33000;
+  const stateTopup  = Math.min(parseFloat(document.getElementById('nysc-state').value) || 0, 15000);
+  const topup       = parseFloat(document.getElementById('state-topup').value) || 0;
+  const ppa         = parseFloat(document.getElementById('ppa-allow').value)   || 0;
+  const other       = parseFloat(document.getElementById('other-income').value) || 0;
+  const total       = FED_STIPEND + topup + ppa + other;
+  const annual      = total * 12;
+
+  document.getElementById('nysc-total').textContent     = fmt(total);
+  document.getElementById('nysc-sub').textContent       =
+    'Fed ₦33,000 + State ₦' + topup.toLocaleString('en-NG') +
+    ' + PPA ₦' + ppa.toLocaleString('en-NG');
+  document.getElementById('nysc-state-out').textContent = fmt(topup);
+  document.getElementById('nysc-ppa-out').textContent   = fmt(ppa);
+  document.getElementById('nysc-annual').textContent    = fmt(annual);
+  document.getElementById('nysc-state-row').textContent = fmt(topup);
+  document.getElementById('nysc-ppa-row').textContent   = fmt(ppa);
+  document.getElementById('nysc-other-row').textContent = fmt(other);
+  document.getElementById('nysc-total-row').textContent = fmt(total);
+
+  document.getElementById('res-nysc').classList.add('show');
+  if (typeof gtag !== 'undefined') {
+    gtag('event', 'calculator_used', { 'tool': 'nysc_allowance' });
+  }
+}
+
+// ── SALARY CALCULATOR ─────────────────────────────────────────────
+function profChange() {
+  const val = document.getElementById('profession').value;
+  if (val !== '0') {
+    document.getElementById('gross-salary').value = val;
+  }
+  calcSalary();
+}
+
+function calcSalary() {
+  const gross       = parseFloat(document.getElementById('gross-salary').value) || 0;
+  const pensionRate = parseFloat(document.getElementById('pension-type').value) || 0;
+  const annual      = gross * 12;
+
+  // CRA — Consolidated Relief Allowance: higher of ₦200,000 or 1% of gross income + ₦200,000
+  const cra         = Math.max(200000, annual * 0.01) + 200000;
+  const taxableAnn  = Math.max(0, annual - cra);
+
+  // Nigerian PAYE slabs 2025 (Finance Act)
+  let tax = 0;
+  const slabs = [
+    [300000,  0.07],
+    [300000,  0.11],
+    [500000,  0.15],
+    [500000,  0.19],
+    [1600000, 0.21],
+    [Infinity,0.24],
+  ];
+  let remaining = taxableAnn;
+  for (const [size, rate] of slabs) {
+    if (remaining <= 0) break;
+    const chunk = Math.min(remaining, size);
+    tax += chunk * rate;
+    remaining -= chunk;
+  }
+  const monthlyTax  = tax / 12;
+  const pension     = gross * pensionRate;
+  const netPay      = gross - monthlyTax - pension;
+  const effectiveTR = gross > 0 ? (monthlyTax / gross * 100) : 0;
+
+  // Update DOM
+  document.getElementById('net-salary').textContent    = fmt(netPay);
+  document.getElementById('sal-sub').textContent       =
+    'After PAYE tax & pension on ₦' + Math.round(gross).toLocaleString('en-NG') + '/month';
+  document.getElementById('gross-out').textContent     = fmt(gross);
+  document.getElementById('tax-out').textContent       = fmt(monthlyTax);
+  document.getElementById('pension-out').textContent   = fmt(pension);
+  document.getElementById('net-out').textContent       = fmt(netPay);
+  document.getElementById('sal-gross-row').textContent = fmt(gross);
+  document.getElementById('sal-cra-row').textContent   = fmt(cra / 12) + '/mo';
+  document.getElementById('sal-taxable-row').textContent = fmt(taxableAnn) + '/yr';
+  document.getElementById('sal-tax-row').textContent   = fmt(monthlyTax);
+  document.getElementById('sal-pension-row').textContent = fmt(pension);
+  document.getElementById('sal-net-row').textContent   = fmt(netPay);
+  document.getElementById('sal-tax-rate').textContent  = fmtP(effectiveTR);
+
+  document.getElementById('res-salary').classList.add('show');
+  if (typeof gtag !== 'undefined') {
+    gtag('event', 'calculator_used', { 'tool': 'salary_calculator' });
+  }
+}
+
+// ── CIVIL SERVICE GRADE LEVEL ─────────────────────────────────────
+let activeGL   = 7;
+let activeBase = 90000;
+
+function setGL(el) {
+  document.querySelectorAll('#gl-pills .pill').forEach(p => p.classList.remove('on'));
+  el.classList.add('on');
+  activeGL   = parseInt(el.dataset.gl);
+  activeBase = parseInt(el.dataset.base);
+  calcGL();
+}
+
+function calcGL() {
+  const step     = Math.max(1, Math.min(15, parseInt(document.getElementById('gl-step').value) || 1));
+  const basic    = activeBase + (step - 1) * activeBase * 0.03; // 3% increment per step
+  const housing  = basic * 0.15;
+  const transport= basic * 0.10;
+  const leave    = basic * 0.10 / 12; // annual leave allowance ÷ 12
+  const gross    = basic + housing + transport + leave;
+  const pension  = basic * 0.08;
+
+  // Simplified PAYE on civil service salary
+  const annual   = gross * 12;
+  const cra      = Math.max(200000, annual * 0.01) + 200000;
+  const taxable  = Math.max(0, annual - cra);
+  let tax = 0;
+  let rem = taxable;
+  for (const [size, rate] of [[300000,.07],[300000,.11],[500000,.15],[500000,.19],[1600000,.21],[Infinity,.24]]) {
+    if (rem <= 0) break;
+    tax += Math.min(rem, size) * rate;
+    rem -= size;
+  }
+  const monthlyTax = tax / 12;
+  const netPay     = gross - pension - monthlyTax;
+
+  document.getElementById('gl-basic').textContent        = fmt(basic);
+  document.getElementById('gl-sub').textContent          =
+    'GL ' + String(activeGL).padStart(2,'0') + ' Step ' + step + ' — Federal Civil Service 2025';
+  document.getElementById('gl-housing').textContent      = fmt(housing);
+  document.getElementById('gl-transport').textContent    = fmt(transport);
+  document.getElementById('gl-total').textContent        = fmt(gross);
+  document.getElementById('gl-net').textContent          = fmt(netPay);
+  document.getElementById('gl-basic-row').textContent    = fmt(basic);
+  document.getElementById('gl-housing-row').textContent  = fmt(housing);
+  document.getElementById('gl-transport-row').textContent= fmt(transport);
+  document.getElementById('gl-leave-row').textContent    = fmt(leave);
+  document.getElementById('gl-total-row').textContent    = fmt(gross);
+  document.getElementById('gl-tax-row').textContent      = fmt(monthlyTax);
+  document.getElementById('gl-pension-row').textContent  = fmt(pension);
+  document.getElementById('gl-net-row').textContent      = fmt(netPay);
+
+  document.getElementById('res-civil').classList.add('show');
+  if (typeof gtag !== 'undefined') {
+    gtag('event', 'calculator_used', { 'tool': 'civil_service_gl' });
+  }
+}
+
+// ── PRIVACY POLICY TOGGLE ─────────────────────────────────────────
+function togglePrivacy() {
+  const el = document.getElementById('privacy-section');
+  el.style.display = el.style.display === 'none' ? 'block' : 'none';
+  if (el.style.display === 'block') {
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+
+// ── COOKIE CONSENT ────────────────────────────────────────────────
+function acceptCookie() {
+  document.getElementById('cookie-bar').classList.add('hidden');
+  try { localStorage.setItem('nc_cookie', '1'); } catch(e) {}
+}
+try {
+  if (localStorage.getItem('nc_cookie') === '1') {
+    document.getElementById('cookie-bar').classList.add('hidden');
+  }
+} catch(e) {}
+
+// ── AUTO-CALCULATE ON LOAD ─────────────────────────────────────────
+window.addEventListener('load', () => {
+  calcNYSC();
+  calcSalary();
+  calcGL();
+});
+</script>
+
+</body>
+</html>
